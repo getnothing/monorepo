@@ -1,0 +1,24 @@
+[submodule "packages/config"]
+	path = packages/config
+	url = https://github.com/getnothing/config.git
+[submodule "packages/ui"]
+	path = packages/ui
+	url = https://github.com/getnothing/ui.git
+[submodule "packages/icons"]
+	path = packages/icons
+	url = https://github.com/getnothing/icons.git
+[submodule "packages/cli"]
+	path = packages/cli
+	url = https://github.com/getnothing/cli.git
+[submodule "packages/mcp"]
+	path = packages/mcp
+	url = https://github.com/getnothing/mcp.git
+[submodule "apps/storybook"]
+	path = apps/storybook
+	url = https://github.com/getnothing/storybook.git
+[submodule "apps/website"]
+	path = apps/website
+	url = https://github.com/getnothing/website.git
+[submodule "apps/boilerplate"]
+	path = apps/boilerplate
+	url = https://github.com/getnothing/boilerplate.git
