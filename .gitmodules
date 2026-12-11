@@ -22,3 +22,6 @@
 [submodule "apps/boilerplate"]
 	path = apps/boilerplate
 	url = https://github.com/getnothing/boilerplate.git
+[submodule "tools/readme"]
+	path = tools/readme
+	url = https://github.com/getnothing/readme.git
