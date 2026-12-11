@@ -1,0 +1,3 @@
+# getnothing landing
+
+The organisation landing page (getnothing.dev, today getnothing.github.io/monorepo), styled with nothing ui itself. `build.ts` holds the content and the project list, inlines `packages/ui/dist/styles.css` and the `site` theme into `dist/assets/nothing-ui.css`, copies `src/site.css` and `src/site.js`, and writes `dist/index.html` and `dist/llms.txt`; versions and the icon count are read from the checked-out projects at build time. From the monorepo root, with `packages/ui` checked out, run `pnpm --filter @getnothing/ui build && node site/build.ts`, then preview with any static server, for example `npx serve site/dist`. Every URL is relative, so the output works at `/` and under `/monorepo/`.
