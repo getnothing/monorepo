@@ -43,6 +43,10 @@ site/redirect/   this repository's Pages site: a redirect to the org landing
 ## Versions and dependencies
 
 - Each publishable package has its own version and Changesets (`.changeset/` in its repository).
-- Between projects, depend on a semver range (`^0.1.0`); `*` is fine for private apps. Never `workspace:*` across
-  repositories: it cannot resolve when a repository is cloned alone.
+- Between projects, before 1.0, depend on `>=X.Y.Z <1`: `X.Y.Z` is the lowest version really needed (the release
+  that added what you use), up to the next major. A caret refuses the next 0.x minor (`^0.1.4` refuses `0.2.0`) and
+  breaks the monorepo install. From 1.0 on, `^X.Y.Z`. `*` only in private apps. Never `workspace:` across
+  repositories: it cannot resolve when a repository is cloned alone. (ui ADR-021, amending ADR-017.)
+- `engines.node` is `>=` the current Node LTS (`>=26` today) in every package that declares it.
+- `pnpm check` enforces both rules on every present project (`scripts/version-ranges.test.ts`).
 - Pull requests that change a published package carry a changeset.
