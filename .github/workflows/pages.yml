@@ -1,5 +1,5 @@
 name: Pages
-# The org landing moved to getnothing/website (https://getnothing.github.io/website/). This site only redirects
+# The org landing moved to getnothing/website (https://getnothing.dev/). This site only redirects
 # /monorepo/ and every path under it to the landing's root.
 on:
   push:
