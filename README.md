@@ -86,7 +86,7 @@ shows up live in `apps/storybook`. A dependency that is not cloned is installed 
 
 Every project is versioned on its own with Changesets. On merge to `main`, its Release workflow applies pending
 changesets, publishes to npm (once the `NPM_TOKEN` secret exists), tags and creates a GitHub Release with the
-package tarball. See [getnothing/config](https://github.com/getnothing/config#reusable-workflows).
+package tarball. See [getnothing/config](https://github.com/getnothing/config#-reusable-workflows).
 
 ## 🤖 Built by AI
 
