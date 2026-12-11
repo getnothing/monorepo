@@ -315,6 +315,39 @@ importers:
 
   packages/config/typescript: {}
 
+  packages/docs:
+    devDependencies:
+      '@changesets/cli':
+        specifier: ^3.1.0
+        version: 3.1.0
+      '@getnothing/oxfmt':
+        specifier: ^0.1.0
+        version: link:../config/oxfmt
+      '@getnothing/oxlint':
+        specifier: ^0.1.0
+        version: link:../config/oxlint
+      '@getnothing/typescript':
+        specifier: ^0.1.0
+        version: link:../config/typescript
+      '@types/node':
+        specifier: ^26.6.12
+        version: 26.6.12
+      oxfmt:
+        specifier: 0.82.0
+        version: 0.82.0
+      oxlint:
+        specifier: 1.97.0
+        version: 1.97.0(oxlint-tsgolint@7.0.2009)
+      oxlint-tsgolint:
+        specifier: '*'
+        version: 7.0.2009
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vitest:
+        specifier: 5.1.2
+        version: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@31.1.0)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
+
   packages/icons:
     devDependencies:
       '@changesets/cli':
