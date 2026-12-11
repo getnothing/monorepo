@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs><clipPath id="c"><polygon points="179.0 82.0 221.0 82.0 221.0 163.6 291.7 122.8 312.7 159.2 242.0 200.0 312.7 240.8 291.7 277.2 221.0 236.4 221.0 318.0 179.0 318.0 179.0 236.4 108.3 277.2 87.3 240.8 158.0 200.0 87.3 159.2 108.3 122.8 179.0 163.6"/></clipPath><linearGradient id="g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6B4DFF"/><stop offset=".55" stop-color="#C255F5"/><stop offset="1" stop-color="#FF5C8A"/></linearGradient><radialGradient id="g1"><stop offset="0" stop-color="#FFB13D"/><stop offset="1" stop-color="#FFB13D" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#3DD6FF"/><stop offset="1" stop-color="#3DD6FF" stop-opacity="0"/></radialGradient><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter></defs>
+  <rect width="400" height="400" fill="#0C0B10"/>
+  <g transform="translate(0 0)">
+    <g filter="url(#blur)" opacity=".6"><g clip-path="url(#c)"><rect x="60" y="60" width="280" height="280" fill="url(#g0)"/><circle cx="118" cy="292" r="128" fill="url(#g1)"/><circle cx="296" cy="112" r="118" fill="url(#g2)"/></g></g>
+    <g clip-path="url(#c)"><rect x="60" y="60" width="280" height="280" fill="url(#g0)"/><circle cx="118" cy="292" r="128" fill="url(#g1)"/><circle cx="296" cy="112" r="118" fill="url(#g2)"/></g>
+  </g>
+</svg>
