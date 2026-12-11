@@ -181,6 +181,9 @@ importers:
         specifier: '*'
         version: link:../../packages/ui
     devDependencies:
+      '@getnothing/docs':
+        specifier: ^0.1.4
+        version: link:../../packages/docs
       '@getnothing/oxfmt':
         specifier: ^0.1.0
         version: link:../../packages/config/oxfmt
