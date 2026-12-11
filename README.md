@@ -3,7 +3,7 @@
   <h1>getnothing monorepo</h1>
   <p><strong>Every getnothing project in one workspace.</strong></p>
   <p>Each project is its own repository; this one brings them together as git submodules, with one install and live reload.</p>
-  <p><a href="https://getnothing.github.io/monorepo/">Website</a> · <a href="https://getnothing.github.io/monorepo/">Docs</a> · <a href="https://github.com/getnothing/monorepo/commits/main">Changelog</a></p>
+  <p><a href="https://getnothing.github.io/website/">Website</a> · <a href="https://getnothing.github.io/docs/">Docs</a> · <a href="https://github.com/getnothing/monorepo/commits/main">Changelog</a></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-44474a)](LICENSE)
 [![CI](https://github.com/getnothing/monorepo/actions/workflows/ci.yml/badge.svg)](https://github.com/getnothing/monorepo/actions/workflows/ci.yml)
@@ -12,8 +12,8 @@
 </div>
 
 > [!NOTE]
-> The org landing is at [getnothing.github.io/monorepo](https://getnothing.github.io/monorepo/) (moving to
-> [getnothing/website](https://github.com/getnothing/website)).
+> The org landing is at [getnothing.github.io/website](https://getnothing.github.io/website/); every project's site is
+> built with [@getnothing/docs](https://getnothing.github.io/docs/).
 
 ## 📖 Table of Contents
 

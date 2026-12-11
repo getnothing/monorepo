@@ -17,7 +17,7 @@
     "test": "turbo run test --filter=!@getnothing/storybook",
     "test:stories": "turbo run test --filter=@getnothing/storybook",
     "format:check": "turbo run format:check",
-    "check": "turbo run format:check build --filter=!@getnothing/storybook && turbo run lint check-types --filter=!@getnothing/storybook && turbo run test --filter=!@getnothing/storybook",
+    "check": "turbo run format:check build --filter=!@getnothing/storybook && turbo run lint check-types --filter=!@getnothing/storybook && turbo run test --filter=!@getnothing/storybook && node --test site/redirect.test.ts",
     "sync": "git submodule update --init --remote --merge && pnpm install",
     "status": "git submodule foreach --quiet 'echo \"$sm_path: $(git rev-parse --abbrev-ref HEAD) $(git status --short | wc -l | tr -d \" \") change(s)\"'",
     "changeset": "node scripts/changeset.ts"
