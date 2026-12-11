@@ -182,16 +182,16 @@ importers:
         version: link:../../packages/ui
     devDependencies:
       '@getnothing/docs':
-        specifier: ^0.1.4
+        specifier: '>=0.2.0 <1'
         version: link:../../packages/docs
       '@getnothing/oxfmt':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../../packages/config/oxfmt
       '@getnothing/oxlint':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../../packages/config/oxlint
       '@getnothing/typescript':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../../packages/config/typescript
       '@storybook/addon-a11y':
         specifier: ^11.0.4
@@ -254,7 +254,7 @@ importers:
   apps/website:
     devDependencies:
       '@getnothing/docs':
-        specifier: ^0.1.4
+        specifier: '>=0.2.3 <1'
         version: link:../../packages/docs
 
   packages/cli:
@@ -263,16 +263,16 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0
       '@getnothing/docs':
-        specifier: ^0.1.4
+        specifier: '>=0.2.0 <1'
         version: link:../docs
       '@getnothing/oxfmt':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxfmt
       '@getnothing/oxlint':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxlint
       '@getnothing/typescript':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/typescript
       '@types/node':
         specifier: ^26.6.12
@@ -299,7 +299,7 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0
       '@getnothing/docs':
-        specifier: ^0.1.4
+        specifier: '>=0.2.0 <1'
         version: link:../docs
       '@types/node':
         specifier: ^26.6.12
@@ -334,10 +334,10 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@getnothing/icons':
-        specifier: workspace:^
+        specifier: '>=0.1.0 <1'
         version: link:../icons
       '@getnothing/ui':
-        specifier: workspace:^
+        specifier: '>=0.11.0 <1'
         version: link:../ui
       '@mdx-js/mdx':
         specifier: ^3.1.1
@@ -416,13 +416,13 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0
       '@getnothing/oxfmt':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxfmt
       '@getnothing/oxlint':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxlint
       '@getnothing/typescript':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/typescript
       '@testing-library/jest-dom':
         specifier: ^8.0.0
@@ -485,13 +485,13 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0
       '@getnothing/oxfmt':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxfmt
       '@getnothing/oxlint':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxlint
       '@getnothing/typescript':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/typescript
       '@phosphor-icons/core':
         specifier: 2.1.1
@@ -549,19 +549,19 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0
       '@getnothing/docs':
-        specifier: ^0.1.4
+        specifier: '>=0.2.0 <1'
         version: link:../docs
       '@getnothing/oxfmt':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxfmt
       '@getnothing/oxlint':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxlint
       '@getnothing/typescript':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/typescript
       '@getnothing/ui':
-        specifier: '*'
+        specifier: '>=0.10.1 <1'
         version: link:../ui
       '@types/node':
         specifier: ^26.6.12
@@ -592,16 +592,16 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0
       '@getnothing/icons':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../icons
       '@getnothing/oxfmt':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxfmt
       '@getnothing/oxlint':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/oxlint
       '@getnothing/typescript':
-        specifier: ^0.1.0
+        specifier: '>=0.1.0 <1'
         version: link:../config/typescript
       '@storybook/react-vite':
         specifier: 11.0.4
