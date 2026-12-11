@@ -1,0 +1,28 @@
+{
+  "name": "getnothing-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Development workspace for every getnothing project, each one a git submodule with its own repository",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=26.13.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "check-types": "turbo run check-types",
+    "test": "turbo run test --filter=!@getnothing/storybook",
+    "test:stories": "turbo run test --filter=@getnothing/storybook",
+    "format:check": "turbo run format:check",
+    "check": "turbo run format:check build --filter=!@getnothing/storybook && turbo run lint check-types --filter=!@getnothing/storybook && turbo run test --filter=!@getnothing/storybook",
+    "sync": "git submodule update --init --remote --merge && pnpm install",
+    "status": "git submodule foreach --quiet 'echo \"$sm_path: $(git rev-parse --abbrev-ref HEAD) $(git status --short | wc -l | tr -d \" \") change(s)\"'",
+    "changeset": "node scripts/changeset.ts"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.14"
+  }
+}
