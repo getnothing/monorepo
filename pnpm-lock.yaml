@@ -393,6 +393,9 @@ importers:
       '@getnothing/typescript':
         specifier: ^0.1.0
         version: link:../config/typescript
+      '@getnothing/ui':
+        specifier: '*'
+        version: link:../ui
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
