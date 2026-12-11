@@ -31,12 +31,13 @@ packages/
 ├── ui/          @getnothing/ui (runtime) + registry/ (registry JSON, llms.txt)
 ├── icons/       @getnothing/icons (owned by the Codex icon agent)
 ├── cli/         @getnothing/cli
-└── mcp/         @getnothing/mcp
+├── mcp/         @getnothing/mcp
+└── docs/        @getnothing/docs: every project's Pages site
 apps/
 ├── storybook/   Storybook of nothing ui
-├── website/     nothing ui documentation site
+├── website/     the org landing, built with @getnothing/docs
 └── boilerplate/ starter app
-site/            this repository's Pages site: the org landing (getnothing.dev)
+site/redirect/   this repository's Pages site: a redirect to the org landing
 ```
 
 ## Versions and dependencies

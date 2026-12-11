@@ -1,11 +1,10 @@
 name: Pages
-# The org landing (getnothing.dev): rebuilt on every push here, daily, and on demand, from the latest main of every
-# project, so the versions it lists follow their releases.
+# The org landing moved to getnothing/website (https://getnothing.github.io/website/). This site only redirects
+# /monorepo/ and every path under it to the landing's root.
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: '0 6 * * *'
+    paths: [site/redirect/**, .github/workflows/pages.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,24 +15,17 @@ concurrency:
   cancel-in-progress: true
 jobs:
   deploy:
-    name: Build and publish
+    name: Publish the redirect
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: git submodule update --init --remote --depth 1
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .nvmrc
-      - run: pnpm install --no-frozen-lockfile
-      - run: pnpm turbo run build --filter=@getnothing/ui
-      - run: node site/build.ts
+      - run: node --test site/redirect.test.ts
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site/dist
+          path: site/redirect
       - id: deployment
         uses: actions/deploy-pages@v4
