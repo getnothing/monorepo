@@ -30,6 +30,7 @@ packages/
 ├── config/      @getnothing/typescript, @getnothing/oxlint, @getnothing/oxfmt + reusable workflows
 ├── ui/          @getnothing/ui (runtime) + registry/ (registry JSON, llms.txt)
 ├── icons/       @getnothing/icons (owned by the Codex icon agent)
+├── charts/      @getnothing/charts: charts on our own SVG, built on ui
 ├── cli/         @getnothing/cli
 ├── mcp/         @getnothing/mcp
 └── docs/        @getnothing/docs: every project's Pages site

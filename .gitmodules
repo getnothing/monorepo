@@ -28,3 +28,6 @@
 [submodule "packages/docs"]
 	path = packages/docs
 	url = https://github.com/getnothing/docs.git
+[submodule "packages/charts"]
+	path = packages/charts
+	url = https://github.com/getnothing/charts.git

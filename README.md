@@ -74,6 +74,7 @@ shows up live in `apps/storybook`. A dependency that is not cloned is installed 
 | --- | --- | --- |
 | `packages/ui` | [getnothing/ui](https://github.com/getnothing/ui) | nothing ui: accessible React 19 primitives and components, themes from one CSS file, registry and llms.txt for agents |
 | `packages/icons` | [getnothing/icons](https://github.com/getnothing/icons) | 1,512 icons in six styles as tree-shakable React components |
+| `packages/charts` | [getnothing/charts](https://github.com/getnothing/charts) | Accessible charts for nothing ui on our own SVG (in development) |
 | `packages/config` | [getnothing/config](https://github.com/getnothing/config) | TypeScript presets, oxlint and oxfmt rules, reusable CI, release and Pages workflows |
 | `packages/cli` | [getnothing/cli](https://github.com/getnothing/cli) | `nothing` CLI: add components as source, apply themes (in development) |
 | `packages/mcp` | [getnothing/mcp](https://github.com/getnothing/mcp) | MCP server for coding agents (in development) |
